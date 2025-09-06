@@ -87,7 +87,7 @@ export async function mergePdfs(pdfFiles: File[], options: MergeOptions): Promis
       title: firstPdf.getTitle() || options.filename,
       author: firstPdf.getAuthor() || '',
       subject: firstPdf.getSubject() || '',
-      creator: 'PDF Tools',
+      creator: 'ConvertifyAJ',
     };
     
     mergedPdf.setTitle(metadata.title);
@@ -96,7 +96,7 @@ export async function mergePdfs(pdfFiles: File[], options: MergeOptions): Promis
     mergedPdf.setCreator(metadata.creator);
   } else {
     mergedPdf.setTitle(options.filename);
-    mergedPdf.setCreator('PDF Tools');
+    mergedPdf.setCreator('ConvertifyAJ');
   }
   
   return await mergedPdf.save();

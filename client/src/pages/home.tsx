@@ -21,7 +21,7 @@ export default function Home() {
               </div>
               <div>
                 <h1 className="text-xl font-bold text-foreground" data-testid="app-title">
-                  PDF Tools
+                  ConvertifyAJ
                 </h1>
                 <p className="text-sm text-muted-foreground" data-testid="app-subtitle">
                   Convert & Merge with Ease
@@ -78,7 +78,7 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-8">
             <div>
               <h3 className="font-semibold text-foreground mb-3" data-testid="footer-title">
-                PDF Tools
+                ConvertifyAJ
               </h3>
               <p className="text-sm text-muted-foreground" data-testid="footer-description">
                 Convert and merge PDF files with ease. Fast, secure, and user-friendly.
@@ -109,7 +109,7 @@ export default function Home() {
           </div>
           <div className="border-t border-border mt-8 pt-4 text-center">
             <p className="text-sm text-muted-foreground" data-testid="copyright">
-              &copy; 2024 PDF Tools. Built with modern web technologies.
+              &copy; 2024 ConvertifyAJ. Built with modern web technologies.
             </p>
           </div>
         </div>
